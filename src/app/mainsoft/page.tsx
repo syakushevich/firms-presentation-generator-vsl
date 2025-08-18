@@ -3,22 +3,11 @@ import React, { useEffect } from "react"
 
 export default function Dashboard() {
   useEffect(() => {
-    // This part tries to remove "dark" class from <html>
-    // In Next.js, it's often better to manage themes using context or a theme provider.
-    // If this is related to a specific Inertia.js setup, keep it.
     document.documentElement.classList.remove("dark")
   }, [])
 
   return (
     <>
-      {/*
-        <Head> from @inertiajs/react is primarily for Inertia.js apps.
-        In Next.js App Router, you typically manage <head> content
-        directly within layout.tsx or page.tsx using the built-in
-        <title> or other meta tags, or by using the `metadata` export.
-        If @inertiajs/react is providing a specific functionality here,
-        ensure it's compatible with Next.js App Router.
-      */}
       <div className="mx-auto w-[80%] px-4 pt-12 md:max-w-screen-lg">
         <h1 className="mb-12 text-center text-3xl font-bold">
           Project Overview
@@ -109,7 +98,7 @@ export default function Dashboard() {
                 </li>
                 <li>
                   <strong className="font-semibold">Frontend:</strong> React.
-                  It's the best choice for building the complex, interactive
+                  It&apos;s the best choice for building the complex, interactive
                   dashboards and data visualizations this platform needs.
                 </li>
                 <li>
@@ -192,7 +181,7 @@ export default function Dashboard() {
                 EBNLab - Reporting & Customization (5-7 weeks):
               </strong>{" "}
               This estimate is expanded to reflect the complexity of the
-              "Custom Builder." Creating a flexible, system-wide feature-flagging
+              &quot;Custom Builder.&quot; Creating a flexible, system-wide feature-flagging
               system that allows clients to toggle functionality requires careful
               backend architecture to prevent conflicts and ensure platform
               stability as new features are added.
@@ -217,12 +206,12 @@ export default function Dashboard() {
           <p className="mb-4">
             To deliver this project successfully, we have assembled a lean,
             expert team of one Machine Learning Engineer and two Full-Stack
-            Developers. This isn't just a random assignment; we specifically
-            matched their skills to your project's needs.
+            Developers. This isn&apos;t just a random assignment; we specifically
+            matched their skills to your project&apos;s needs.
           </p>
           <p>
             Our developers have direct experience working with the exact tech
-            stack we've proposed—Ruby on Rails, React, and Python for AI. More
+            stack we&apos;ve proposed—Ruby on Rails, React, and Python for AI. More
             importantly, they have a proven track record of building and scaling
             products for startups like yours. They understand the need to move
             quickly, build robustly, and focus on what matters most to users.

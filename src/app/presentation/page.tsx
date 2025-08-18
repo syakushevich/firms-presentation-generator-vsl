@@ -1,6 +1,14 @@
+"use client"
+import React, { useEffect } from "react"
 import cs from '../presentation.module.css'
 
-export default function Presentation({ name }) {
+export default function Presentation() {
+  useEffect(() => {
+    // This useEffect will run on the client side
+    // and remove the "dark" class from the <html> element.
+    document.documentElement.classList.remove("dark")
+  }, [])
+
   return (
     <>
       <div className={cs.root}>
@@ -33,7 +41,7 @@ export default function Presentation({ name }) {
         </p>
 
         <h3 className={cs.presentationIncludesHeading}>
-          The presentation could include (we can discuss what you want, it's
+          The presentation could include (we can discuss what you want, it&apos;s
           just a draft):
         </h3>
         <ul className={cs.presentationDetailsList}>
@@ -44,8 +52,6 @@ export default function Presentation({ name }) {
             technology and the role of each employee.
           </li>
         </ul>
-
-        {/* Removed the call to action paragraph and button */}
       </div>
     </>
   )
