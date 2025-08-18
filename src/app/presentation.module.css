@@ -1,0 +1,113 @@
+/* InertiaExample.module.css */
+
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Keep centered for overall layout */
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Removed .h1 styling as it's no longer used */
+
+.videoContainer {
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 800px; /* Adjust as needed */
+  display: flex;
+  justify-content: center;
+}
+
+.video {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tldrHeading {
+  font-size: 1.8rem;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem; /* Adjusted margin */
+  color: #555;
+  text-align: left; /* Left-aligned */
+  width: 100%; /* Take full width to allow left alignment */
+  max-width: 800px; /* Match video max-width */
+  padding-left: 0; /* Ensure no extra padding pushes it right */
+}
+
+.tldrSummary,
+.tldrHypothesis,
+.presentationIncludesHeading,
+.presentationDetailsList {
+  width: 100%; /* Take full width to allow left alignment */
+  max-width: 800px; /* Match video max-width */
+  text-align: left; /* Left-aligned */
+}
+
+.tldrSummary {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.boldText {
+  font-weight: bold;
+}
+
+.tldrHypothesis {
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+  font-style: italic; /* Added italic for the hypothesis */
+  color: #666;
+}
+
+.presentationIncludesHeading {
+  font-size: 1.3rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  color: #007bff; /* A distinct color for this heading */
+}
+
+.presentationDetailsList {
+  list-style-type: disc;
+  margin-bottom: 2rem; /* Adjusted margin */
+  padding-left: 20px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.presentationDetailsList li {
+  margin-bottom: 0.8rem;
+}
+
+.callToAction {
+  font-size: 1.2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.buttonContainer {
+  margin-top: 1rem;
+}
+
+.calendlyButton {
+  display: inline-block;
+  background-color: #28a745; /* Green button */
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.calendlyButton:hover {
+  background-color: #218838; /* Darker green on hover */
+}
